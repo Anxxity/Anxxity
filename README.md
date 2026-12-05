@@ -131,19 +131,7 @@ philosophy: "Build intelligent. Engineer reliable. Automate everything."
 ## 06 // DEVELOPMENT ACTIVITY
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anxxity&bg_color=020617&color=38BDF8&line=818CF8&point=F8FAFC&area=true&area_color=1E3A8A&hide_border=true" />
-</div>
-
-<!-- ==================== ANIMATED SNAKE ==================== -->
-
-## 07 // CONTRIBUTION SIMULATION
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anxxity/Anxxity/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anxxity/Anxxity/output/github-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Anxxity/Anxxity/output/github-snake-dark.svg" />
-  </picture>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Anxxity&bg_color=020617&color=38BDF8&line=818CF8&point=F8FAFC&area=true&area_color=1E3A8A&hide_border=true" alt="GitHub development activity over the last 31 days" />
 </div>
 
 <!-- ==================== FOOTER ==================== -->
