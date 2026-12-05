@@ -1,62 +1,89 @@
-<h1 align="center">Hi, I'm Remin Mohammed 👋</h1>
-<h3 align="center">© ᴍʏ ᴀɪᴍ ɪꜱ ᴛᴏ ᴄʀᴇᴀᴛᴇ ꜱᴄʀɪᴘᴛꜱ ꜰᴏʀ ꜰɪᴠᴇᴍ</h3>
+<!-- 3D Extruded Capsule Header -->
 
 
+<!-- Dynamic Typing Sub-Banner -->
+<div align="center">
+  <a href="https://remin.quest">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+AI+Infrastructure+%26+Pipelines;Crafting+High-Performance+FiveM+Scripts;Engineering+Autonomous+Robotics+%26+ROS+Systems" alt="Typing SVG" />
+  </a>
+</div>
+
+<!-- 3D-Style Raised Action Buttons -->
 <p align="center">
- <img src="https://komarev.com/ghpvc/?username=Anxxity&label=Profile%20Views&color=0e75b6&style=flat" alt="Anxxity" />
-</p>
-
----
-
-## 🅛🅐🅝🅖🅤🅐🅖🅔🅢
-<p align="center">
-  
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS-%23323330.svg?style=for-the-badge&logo=CSS) ![Python](https://img.shields.io/badge/python-%23323330.svg?style=for-the-badge&logo=python&logoColor=%blue)
-
-</p>
-
----
-
-## 🅛🅘🅑🅡🅐🅡🅘🅔🅢
-<p align="center">
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  ![ROS](https://img.shields.io/badge/ROS-28324a?style=for-the-badge&logo=ros&logoColor=white)  
-</p>
-
----
-
-## 🅓🅑🅜🅢
-<p align="center">
-
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)      
-</p>
-
----
-
-## 🅣🅞🅞🅛🅢
-<p align="center">
-
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Photopea](https://img.shields.io/badge/photopea-18a497.svg?style=for-the-badge&logo=photopea&logoColor=white)      
-</p>
-
----
-
-## 📊 GitHub Stats
-<p align="center">
- <img src="https://github-readme-stats-nine-virid-73.vercel.app/api?username=Anxxity&show_icons=true&theme=date_night&hide_rank=false" alt="GitHub Stats" />
- <br>
- <img src="https://github-readme-stats-nine-virid-73.vercel.app/api/top-langs/?username=Anxxity&theme=date_night" alt="Top Languages" />
-</p>
-
----
-
-## 📬 Connect with Me
-<p align="center">
+  <a href="https://remin.quest/">
+    <img src="https://img.shields.io/badge/Portfolio-remin.quest-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  </a>
   <a href="https://linktr.ee/reminmohammed">
-    <img src="https://custom-icon-badges.demolab.com/badge/Contact%20Me-red?style=for-the-badge&logo=video&logoColor=white" alt="Contact Me"/>
+    <img src="https://img.shields.io/badge/Connect-Linktree-0F172A?style=for-the-badge&logo=linktree&logoColor=4ADE80" alt="Linktree" />
   </a>
- 
-   <a href="https://remin.space/">
-    <img src="https://custom-icon-badges.demolab.com/badge/website-blue?style=for-the-badge&logo=website&logoColor=white" alt="website"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Anxxity&label=Views&color=0F172A&style=for-the-badge" alt="Profile Views" />
 </p>
+
+<br />
+
+<!-- Bento Grid: Architecture & Tech Arsenal -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide/cpu.svg?color=%2338BDF8" width="20" height="20" align="absmiddle" />
+        &nbsp;Core Focus
+      </h3>
+      <ul>
+        <li><b>AI Infrastructure:</b> Low-latency inference pipelines, model orchestration, and scalable backend systems.</li>
+        <li><b>FiveM Development:</b> Custom Lua & JS game mechanics, NUI interfaces, and optimized server resources.</li>
+        <li><b>Robotics & Automation:</b> ROS nodes, hardware-software integration, and real-time telemetry.</li>
+        <li><b>Full-Stack Web:</b> Responsive interfaces built with React, TypeScript, and Tailwind CSS.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://api.iconify.design/lucide/layers.svg?color=%2338BDF8" width="20" height="20" align="absmiddle" />
+        &nbsp;Tech Arsenal
+      </h3>
+      <p><b>Languages</b><br>
+        <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=FDE047" />
+        <img src="https://img.shields.io/badge/Lua-1E293B?style=flat-square&logo=lua&logoColor=60A5FA" />
+        <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=FACC15" />
+        <img src="https://img.shields.io/badge/HTML5_%26_CSS3-1E293B?style=flat-square&logo=html5&logoColor=FB923C" />
+      </p>
+      <p><b>AI, Robotics & Frameworks</b><br>
+        <img src="https://img.shields.io/badge/ROS-1E293B?style=flat-square&logo=ros&logoColor=F8FAFC" />
+        <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=4ADE80" />
+        <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=2DD4BF" />
+      </p>
+      <p><b>Data & Design</b><br>
+        <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=4ADE80" />
+        <img src="https://img.shields.io/badge/Apache-1E293B?style=flat-square&logo=apache&logoColor=F87171" />
+        <img src="https://img.shields.io/badge/Figma-1E293B?style=flat-square&logo=figma&logoColor=F472B6" />
+        <img src="https://img.shields.io/badge/Photoshop-1E293B?style=flat-square&logo=adobephotoshop&logoColor=60A5FA" />
+        <img src="https://img.shields.io/badge/Photopea-1E293B?style=flat-square&logo=photopea&logoColor=2DD4BF" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- 3D Isometric Contribution Cityscape -->
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anxxity&theme=tokyonight" width="100%" alt="3D Contribution Activity" />
+</div>
+
+<br />
+
+<!-- Unified Telemetry & Stats -->
+<div align="center">
+  <img height="165" src="https://github-readme-stats-nine-virid-73.vercel.app/api?username=Anxxity&show_icons=true&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&hide_rank=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-nine-virid-73.vercel.app/api/top-langs/?username=Anxxity&layout=compact&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+</div>
+
+<br />
+
+<!-- 3D Wave Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=80&section=footer" width="100%" />
+</div>
