@@ -68,9 +68,10 @@
 
 <br />
 
-<!-- 3D Isometric Contribution Cityscape -->
+## 04 // 3D CONTRIBUTION LANDSCAPE
+
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anxxity&theme=tokyonight" width="100%" alt="3D Contribution Activity" />
+  <img width="100%" src="https://raw.githubusercontent.com/Anxxity/Anxxity/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
 </div>
 
 <br />
@@ -79,6 +80,24 @@
 <div align="center">
   <img height="165" src="https://github-readme-stats-nine-virid-73.vercel.app/api?username=Anxxity&show_icons=true&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&hide_rank=false" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats-nine-virid-73.vercel.app/api/top-langs/?username=Anxxity&layout=compact&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+</div>
+
+<br />
+
+## 06 // DEVELOPMENT ACTIVITY
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anxxity&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+</div>
+
+## 07 // CONTRIBUTION SIMULATION
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anxxity/Anxxity/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anxxity/Anxxity/output/github-snake.svg" />
+    <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/Anxxity/Anxxity/output/github-snake.svg" />
+  </picture>
 </div>
 
 <br />
